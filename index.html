@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Click me</title>
+<style>
+button { position: absolute; padding: 20px 40px; font-size: 24px; }
+</style>
+</head>
+<body>
+<button id="btn">CLICK ME</button>
+<script>
+const btn = document.getElementById('btn');
+btn.onmouseover = () => {
+    btn.style.left = Math.random() * 90 + '%';
+    btn.style.top = Math.random() * 90 + '%';
+};
+</script>
+</body>
+</html>
